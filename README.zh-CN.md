@@ -34,7 +34,7 @@
 
 ## 安装
 
-插件处于测试阶段，请用 [BRAT](https://github.com/TfTHacker/obsidian42-brat) 安装，仓库地址填 `yishan/typefeel-obsidian`。需要 Obsidian 1.8.7 或更新版本。
+在 Obsidian 中打开 **设置 → 社区插件 → 浏览**，搜索 [Typefeel](https://community.obsidian.md/plugins/typefeel)，然后选择 **安装** 和 **启用**。需要 Obsidian 1.8.7 或更新版本。
 
 手机端尚未测试。
 
