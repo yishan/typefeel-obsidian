@@ -34,7 +34,7 @@ In practice, press `Esc` to restart the current text. In the game, press `Esc` o
 
 ## Install
 
-The plugin is in testing. Install it with [BRAT](https://github.com/TfTHacker/obsidian42-brat) using the repository `yishan/typefeel-obsidian`. It requires Obsidian 1.8.7 or later.
+In Obsidian, open **Settings → Community plugins → Browse**, search for [Typefeel](https://community.obsidian.md/plugins/typefeel), then select **Install** and **Enable**. Requires Obsidian 1.8.7 or later.
 
 Mobile has not been tested yet.
 
